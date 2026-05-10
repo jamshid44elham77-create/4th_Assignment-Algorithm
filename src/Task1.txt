@@ -1,0 +1,43 @@
+TASK 1 – DEPTH FIRST SEARCH (DFS)
+
+Graph Adjacency List:
+A: C B D
+B: A C E G
+C: A B D
+D: C A
+E: G F B
+F: G E
+G: F B
+
+Source Node: A
+
+DFS Trace:
+
+Step 1: Visit A
+Visited: A
+
+Step 2: Visit C
+Visited: A, C
+
+Step 3: Visit B
+Visited: A, C, B
+
+Step 4: Visit E
+Visited: A, C, B, E
+
+Step 5: Visit G
+Visited: A, C, B, E, G
+
+Step 6: Visit F
+Visited: A, C, B, E, G, F
+
+Backtrack to G
+Backtrack to E
+Backtrack to B
+Backtrack to C
+
+Step 7: Visit D
+Visited: A, C, B, E, G, F, D
+
+DFS Traversal Order:
+A → C → B → E → G → F → D

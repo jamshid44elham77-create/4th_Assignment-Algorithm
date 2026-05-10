@@ -1,0 +1,43 @@
+TASK 2 – BREADTH FIRST SEARCH (BFS)
+
+Source Node: A
+
+BFS Trace:
+
+Step 1:
+Visit A
+Queue: [A]
+
+Step 2:
+Remove A
+Add C, B, D
+Queue: [C, B, D]
+
+Step 3:
+Remove C
+Queue: [B, D]
+
+Step 4:
+Remove B
+Add E, G
+Queue: [D, E, G]
+
+Step 5:
+Remove D
+Queue: [E, G]
+
+Step 6:
+Remove E
+Add F
+Queue: [G, F]
+
+Step 7:
+Remove G
+Queue: [F]
+
+Step 8:
+Remove F
+Queue: []
+
+BFS Traversal Order:
+A → C → B → D → E → G → F

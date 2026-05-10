@@ -1,0 +1,30 @@
+TASK 4 – SHORTEST PATH
+
+Find shortest path from Edinburgh to Dundee using Dijkstra algorithm.
+
+Initial Distances:
+Edinburgh = 0
+Stirling = ∞
+Perth = ∞
+Dundee = ∞
+Glasgow = ∞
+
+Visit Edinburgh:
+Stirling = 50
+Perth = 100
+Glasgow = 70
+
+Visit Stirling:
+Perth = 90
+
+Visit Glasgow:
+No update
+
+Visit Perth:
+Dundee = 150
+
+Shortest Path:
+Edinburgh → Stirling → Perth → Dundee
+
+Minimum Distance:
+150
